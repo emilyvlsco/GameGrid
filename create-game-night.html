@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameGrid</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Josefin+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">GameGrid</h1>
+
+            <div class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="games.html">Game Library</a>
+                <a href="create-game-night.html">Create Game Night</a>
+                <a href="game-night-details.html">Game Night Details</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Create Event Form -->
+    <main class="content-section">
+        <h2>Create Game Night</h2>
+        <p>Plan your next board game night!</p>
+
+        <form class="event-form" action="game-night-details.html">
+
+            <label for="event-name">Event Name</label>
+            <input type="text" id="event-name"
+                   placeholder="Friday Game Night" required>
+
+            <label for="event-date">Date</label>
+            <input type="date" id="event-date" required>
+
+            <label for="event-time">Time</label>
+            <input type="time" id="event-time" required>
+
+            <label for="location">Location</label>
+            <input type="text" id="location"
+                   placeholder="Enter location">
+
+            <label for="players">Players</label>
+            <textarea id="players"
+                placeholder="Enter player names"></textarea>
+
+            <h3>Select Games</h3>
+
+            <div class="game-options">
+                <label>
+                    <input type="checkbox" name="games"
+                           value="Monopoly">
+                    Monopoly
+                </label>
+
+                <label>
+                    <input type="checkbox" name="games"
+                           value="Catan">
+                    Catan
+                </label>
+
+                <label>
+                    <input type="checkbox" name="games"
+                           value="Uno">
+                    Uno
+                </label>
+
+                <label>
+                    <input type="checkbox" name="games"
+                           value="Clue">
+                    Clue
+                </label>
+            </div>
+
+            <button type="submit" class="button">
+                Create Game Night
+            </button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>- GameGrid -</p>
+    </footer>
+
+</body>
+</html>
