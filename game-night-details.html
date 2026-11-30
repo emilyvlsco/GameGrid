@@ -29,48 +29,25 @@
     <!-- Event Details -->
     <main class="content-section">
 
-        <h2>Friday Game Night</h2>
+        
+        <h2 id="details-title">Game Night Details</h2>
 
         <div class="card-container">
             <div class="card">
                 <h3>Event Information</h3>
-                <p>Date: October 16, 2026</p>
-                <p>Time: 6:00 PM</p>
-                <p>Location: Emily's House</p>
+                <div id="event-information"></div>
             </div>
 
             <div class="card">
                 <h3>Players</h3>
-                <p>Emily</p>
-                <p>Timothy</p>
-                <p>Jordan</p>
-                <p>Taylor</p>
+                <div id="event-players"></div>
             </div>
         </div>
 
-        <!-- Selected Games -->
         <h2>Selected Games</h2>
+        <div class="card-container" id="selected-games"></div>
 
-        <div class="card-container">
-            <div class="card">
-                <h3>Monopoly</h3>
-                <p>2-6 Players</p>
-            </div>
-
-            <div class="card">
-                <h3>Uno</h3>
-                <p>2-10 Players</p>
-            </div>
-
-            <div class="card">
-                <h3>Catan</h3>
-                <p>3-4 Players</p>
-            </div>
-        </div>
-
-        <!-- Scoreboard -->
         <h2>Scoreboard</h2>
-
         <table class="scoreboard">
             <thead>
                 <tr>
@@ -78,32 +55,14 @@
                     <th>Score</th>
                 </tr>
             </thead>
-
-            <tbody>
-                <tr>
-                    <td>Emily</td>
-                    <td>120</td>
-                </tr>
-                <tr>
-                    <td>Timothy</td>
-                    <td>95</td>
-                </tr>
-                <tr>
-                    <td>Jordan</td>
-                    <td>80</td>
-                </tr>
-                <tr>
-                    <td>Taylor</td>
-                    <td>65</td>
-                </tr>
-            </tbody>
+            <tbody id="scoreboard-body"></tbody>
         </table>
-
     </main>
 
     <footer>
         <p>- GameGrid - </p>
     </footer>
 
+<script src="script.js" defer></script>
 </body>
 </html>
