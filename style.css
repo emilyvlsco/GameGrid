@@ -137,3 +137,207 @@ h1, h2, h3, .logo {
 button, input, select, textarea {
     font-family: 'Josefin Sans', sans-serif;
 }
+
+.game-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.game-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card h3 {
+    color: #D94F45;
+}
+
+.content-section {
+    padding: 50px 8%;
+}
+
+.content-section h2 {
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.button:hover {
+    background-color: #B93D35;
+}
+
+/* Fix Footer Link Colors */
+
+.site-footer a,
+.site-footer a:visited {
+    color: #FFF0D1;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #D94F45;
+    text-decoration: underline;
+}
+
+
+/* Dashboard Sections */
+
+.section-description {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+/* Feature Cards */
+
+.feature-card {
+    text-align: center;
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+}
+
+.feature-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: #D94F45;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.feature-card a {
+    color: #D94F45;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.feature-card a:hover {
+    text-decoration: underline;
+}
+
+/* Card Improvements */
+
+.card {
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Quick Links */
+
+.quick-links {
+    background-color: #79B89A;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.quick-links h2 {
+    font-family: 'Bree Serif', serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.quick-links p {
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.quick-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Footer */
+
+.site-footer {
+    background-color: #382F2A;
+    color: #FFF0D1;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.site-footer h3 {
+    font-family: 'Bree Serif', serif;
+    font-size: 26px;
+    color: #D94F45;
+    margin-bottom: 10px;
+}
+
+.site-footer p {
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #FFF0D1;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #D94F45;
+}
+
+.footer-bottom {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+    .feature-card {
+        max-width: 100%;
+    }
+
+    .quick-links h2 {
+        font-size: 24px;
+    }
+}
