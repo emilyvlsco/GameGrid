@@ -32,9 +32,10 @@
 
         <!-- Search -->
         <div class="search-section">
-            <input type="text" placeholder="Search games...">
+            <input type="text" id="game-search"
+                placeholder="Search games...">
 
-            <select>
+            <select id="category-filter">
                 <option>All Categories</option>
                 <option>Strategy</option>
                 <option>Party</option>
@@ -46,28 +47,28 @@
         <!-- Game Cards -->
         <div class="card-container">
 
-            <div class="card">
+            <div class="card" data-category="Family" >
                 <h3>Monopoly</h3>
                 <p>Category: Family</p>
                 <p>Players: 2-6</p>
                 <p>Buy, trade, and build your empire!</p>
             </div>
 
-            <div class="card">
+            <div class="card" data-category="Strategy">
                 <h3>Catan</h3>
                 <p>Category: Strategy</p>
                 <p>Players: 3-4</p>
                 <p>Collect resources and build settlements.</p>
             </div>
 
-            <div class="card">
+            <div class="card" data-category="Card Games">
                 <h3>Uno</h3>
                 <p>Category: Card Games</p>
                 <p>Players: 2-10</p>
                 <p>Match colors and numbers to win!</p>
             </div>
 
-            <div class="card">
+            <div class="card" data-category="Family">
                 <h3>Clue</h3>
                 <p>Category: Family</p>
                 <p>Players: 2-6</p>
@@ -81,5 +82,6 @@
         <p>- GameGrid -</p>
     </footer>
 
+<script src="script.js" defer></script>
 </body>
 </html>
