@@ -189,4 +189,68 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         }
     } 
+
+    const upcomingEvents = document.getElementById("upcoming-events");
+
+    if (upcomingEvents) {
+        const events = JSON.parse(
+            localStorage.getItem("gameNights") || "[]"
+        );
+
+        const now = new Date();
+
+        const futureEvents = events
+            .filter(event => {
+                const eventDate = new Date(
+                    `${event.date}T${event.time || "00:00"}`
+                );
+
+                return eventDate >= now;
+            })
+            .sort((a, b) => {
+                const first = `${a.date}T${a.time}`;
+                const second = `${b.date}T${b.time}`;
+
+                return first.localeCompare(second);
+            });
+
+        if (futureEvents.length === 0) {
+            const message = document.createElement("p");
+            message.textContent =
+                "No upcoming game nights. Create one!";
+            upcomingEvents.appendChild(message);
+        }
+
+        futureEvents.forEach(event => {
+            const card = document.createElement("article");
+            card.className = "card";
+
+            const heading = document.createElement("h3");
+            heading.textContent = event.name;
+
+            const date = document.createElement("p");
+            date.textContent = `Date: ${event.date}`;
+
+            const time = document.createElement("p");
+            time.textContent = `Time: ${event.time}`;
+
+            const players = document.createElement("p");
+            players.textContent =
+                `Players: ${event.players.length}`;
+
+            const link = document.createElement("a");
+            link.href = "game-night-details.html";
+            link.textContent = "View Details";
+
+            link.addEventListener("click", () => {
+                localStorage.setItem(
+                    "selectedGameNight",
+                    event.id
+                );
+            });
+
+            card.append(heading, date, time, players, link);
+            upcomingEvents.appendChild(card);
+        });
+    }
 });
